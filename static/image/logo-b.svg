@@ -1,0 +1,7 @@
+<svg width="220" height="96" viewBox="0 0 220 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="96" rx="20" fill="#F8F5EE"/>
+  <rect x="18" y="18" width="58" height="58" rx="16" fill="#D6812C"/>
+  <path d="M47 29L59 47L47 65L35 47L47 29Z" fill="white"/>
+  <text x="94" y="42" fill="#3C2D1F" font-family="Arial, sans-serif" font-size="18" font-weight="700">Anonymous</text>
+  <text x="94" y="64" fill="#7A624B" font-family="Arial, sans-serif" font-size="15">Institution B</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" rx="24" fill="#FCF8F2"/>
+  <rect x="28" y="28" width="584" height="304" rx="18" fill="white" stroke="#ECD9C5"/>
+  <rect x="84" y="196" width="64" height="88" rx="14" fill="#F0C79E"/>
+  <rect x="176" y="156" width="64" height="128" rx="14" fill="#D6812C"/>
+  <rect x="268" y="178" width="64" height="106" rx="14" fill="#E6B482"/>
+  <rect x="360" y="128" width="64" height="156" rx="14" fill="#B85F1B"/>
+  <rect x="452" y="168" width="64" height="116" rx="14" fill="#F1D5B8"/>
+  <text x="78" y="88" fill="#4B341E" font-family="Arial, sans-serif" font-size="28" font-weight="700">Comparison Slot</text>
+  <text x="78" y="118" fill="#7E654F" font-family="Arial, sans-serif" font-size="20">Replace with benchmark, ablation, or gallery panel</text>
+</svg>

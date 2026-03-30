@@ -1,293 +1,344 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="fontawesome-i2svg-active fontawesome-i2svg-complete" lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Learn2Fold</title>
+    <meta charset="utf-8" />
     <meta
       name="description"
-      content="Learn2Fold project page scaffold for GitHub Pages."
+      content="Learn2Fold project homepage in the ElastoGen-style academic template."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="keywords" content="Learn2Fold, project page, GitHub Pages" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Learn2Fold</title>
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
+
+    <link rel="stylesheet" href="./static/css/bulma.min.css" />
+    <link rel="stylesheet" href="./static/css/bulma-carousel.min.css" />
+    <link rel="stylesheet" href="./static/css/bulma-slider.min.css" />
+    <link rel="stylesheet" href="./static/css/fontawesome.all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"
+    />
+    <link rel="stylesheet" href="./static/css/index.css" />
+    <link rel="icon" href="./static/image/pen.png" />
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="./static/js/fontawesome.all.min.js"></script>
+    <script src="./static/js/bulma-carousel.min.js"></script>
+    <script src="./static/js/bulma-slider.min.js"></script>
+    <script src="./static/js/index.js"></script>
+
+    <style>
+      .image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .image-container img {
+        height: auto;
+        max-height: 100px;
+        width: auto;
+        margin: 0 10px;
+      }
+
+      .fullscreen-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        display: none;
+      }
+
+      .fullscreen-container img {
+        max-width: 90%;
+        max-height: 90%;
+        object-fit: contain;
+      }
+
+      .fullscreen-container.show {
+        display: flex;
+      }
+    </style>
+
+    <script>
+      function toggleFullscreen(img) {
+        const container = document.getElementById("fullscreenContainer");
+        const fullscreenImage = document.getElementById("fullscreenImage");
+
+        if (container.classList.contains("show")) {
+          container.classList.remove("show");
+        } else {
+          fullscreenImage.src = img.src;
+          container.classList.add("show");
+        }
+      }
+    </script>
   </head>
+
   <body>
-    <div class="site-backdrop" aria-hidden="true"></div>
-    <div class="page-shell">
-      <header class="topbar">
-        <a class="brand" href="#top">Learn2Fold</a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#abstract">Abstract</a>
-          <a href="#method">Method</a>
-          <a href="#results">Results</a>
-          <a href="#resources">Resources</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
-
-      <main id="top">
-        <section class="hero section reveal">
-          <div class="hero-copy">
-            <p class="eyebrow">Research Project Page</p>
-            <h1>Learn2Fold</h1>
-            <p class="lead">
-              Replace this line with a sharp one-sentence summary of the
-              project, similar to the headline style used on the ElastoGen
-              page.
-            </p>
-
-            <div class="notice-card">
-              This page is fully deployable as-is, but the text, paper links,
-              figures, and author list below are placeholders that should be
-              finalized before public release.
-            </div>
-
-            <div class="meta-grid">
-              <article class="meta-card">
-                <span class="meta-label">Authors</span>
-                <p>Add your author list here, with links if needed.</p>
-              </article>
-              <article class="meta-card">
-                <span class="meta-label">Affiliations</span>
-                <p>Add lab, university, or organization names here.</p>
-              </article>
-              <article class="meta-card">
-                <span class="meta-label">Status</span>
-                <p>Project page scaffolded. Replace links and visuals next.</p>
-              </article>
-            </div>
-
-            <div class="cta-row">
-              <a class="button primary" href="#resources">View Resources</a>
-              <a class="button secondary" href="#abstract">Read Overview</a>
-            </div>
-
-            <div class="quick-links" aria-label="Project links">
-              <a href="#resources">Paper</a>
-              <a href="#resources">Code</a>
-              <a href="#resources">Dataset</a>
-              <a href="#resources">Demo</a>
-            </div>
-          </div>
-
-          <div class="hero-visual">
-            <div class="visual-frame">
-              <img
-                src="./assets/learn2fold-orbit.svg"
-                alt="Abstract visual placeholder for the Learn2Fold homepage"
-              />
-            </div>
-            <div class="metric-stack">
-              <div class="metric-card">
-                <span class="metric-value">01</span>
-                <p>Swap in your teaser figure, architecture overview, or key visual.</p>
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+              <h1 class="title is-1 publication-title">Learn2Fold</h1>
+              <h2 class="subtitle is-3 publication-subtitle">
+                Anonymous project homepage template
+              </h2>
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">
+                  <a href="#">Anonymous Authors</a><sup>1,2,3</sup>
+                </span>
               </div>
-              <div class="metric-card accent">
-                <span class="metric-value">02</span>
-                <p>All paths are relative, so this works on a GitHub Pages project site.</p>
+
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">
+                  Anonymous Institution A<sup>1</sup>, Anonymous Institution
+                  B<sup>2</sup>, Anonymous Institution C<sup>3</sup>
+                </span>
+              </div>
+
+              <div>Author and affiliation details withheld for anonymous release.</div>
+
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <span class="link-block">
+                    <a href="#" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                      </span>
+                      <span>Paper</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="ai ai-arxiv"></i>
+                      </span>
+                      <span>arXiv</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a
+                      href="./static/video/placeholder.mp4"
+                      class="external-link button is-normal is-rounded is-dark"
+                    >
+                      <span class="icon">
+                        <i class="fab fa-youtube"></i>
+                      </span>
+                      <span>Video</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a
+                      href="https://github.com/Learn2Fold/Learn2Fold"
+                      class="external-link button is-normal is-rounded is-dark"
+                    >
+                      <span class="icon">
+                        <i class="fab fa-github"></i>
+                      </span>
+                      <span>Code</span>
+                    </a>
+                  </span>
+                </div>
               </div>
             </div>
           </div>
-        </section>
 
-        <section id="abstract" class="section section-grid reveal">
-          <div class="section-heading">
-            <p class="eyebrow">Overview</p>
-            <h2>Abstract</h2>
+          <div class="image-container">
+            <img src="./static/image/logo-a.svg" alt="Anonymous affiliation A" />
+            <img src="./static/image/logo-b.svg" alt="Anonymous affiliation B" />
+            <img src="./static/image/logo-c.svg" alt="Anonymous affiliation C" />
           </div>
-          <div class="section-body">
-            <p>
-              Learn2Fold currently uses placeholder copy so the site can be set
-              up before the paper text is finalized. Replace this paragraph with
-              your real abstract, then update the resources section with the
-              final paper, code, dataset, and demo links.
-            </p>
-            <p>
-              The layout is intentionally close to an academic project page:
-              concise headline, authors and affiliations up top, a resource link
-              strip, method figure, result gallery, and a citation block. That
-              gives you the same publishing pattern as the reference page
-              without copying its content directly.
-            </p>
-            <aside class="callout">
-              <strong>Publishing note:</strong> if your site lives at
-              <code>username.github.io/Learn2Fold/</code>, this template works
-              without extra path fixes because every asset uses a relative URL.
-            </aside>
-          </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <section id="method" class="section reveal">
-          <div class="section-grid">
-            <div class="section-heading">
-              <p class="eyebrow">Pipeline</p>
-              <h2>Method</h2>
-            </div>
-            <div class="section-body">
-              <div class="step-grid">
-                <article class="step-card">
-                  <span class="step-index">1</span>
-                  <h3>Problem Setup</h3>
-                  <p>
-                    Summarize the input, data source, or task framing in one
-                    short paragraph.
-                  </p>
-                </article>
-                <article class="step-card">
-                  <span class="step-index">2</span>
-                  <h3>Core Model</h3>
-                  <p>
-                    Explain the central model idea, architectural novelty, or
-                    training recipe.
-                  </p>
-                </article>
-                <article class="step-card">
-                  <span class="step-index">3</span>
-                  <h3>Output</h3>
-                  <p>
-                    Describe what the method produces and why it matters.
-                  </p>
-                </article>
+    <section class="section">
+      <div class="container is-max-desktop">
+        <h2 class="subtitle center">
+          <b style="font-size: 1.3em;">
+            <span class="dnerf">Learn2Fold</span> uses the exact ElastoGen-style
+            academic homepage layout, ready for your final title, abstract, and
+            assets.
+          </b>
+        </h2>
+        <h2 class="title is-2 has-text-centered">Abstract</h2>
+        <h2 class="subtitle has-text-justified">
+          This page currently contains anonymous placeholder content so the site
+          can be published immediately while preserving the same overall visual
+          structure as the ElastoGen reference page. Replace this paragraph with
+          the actual Learn2Fold abstract, then update the buttons above with the
+          final paper, arXiv, video, and code links.
+        </h2>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="hero-body">
+          <h2 class="title is-2 has-text-centered">Pipeline &amp; Network Architecture</h2>
+
+          <div class="columns is-centered is-full-width">
+            <div class="column">
+              <div class="content">
+                <img src="./static/image/pipeline-overview.svg" alt="Learn2Fold pipeline overview placeholder" />
+                <br /><br />
+                Replace this left panel with the main Learn2Fold teaser or method
+                overview. The section layout, spacing, and typography match the
+                reference template.
               </div>
-
-              <figure class="figure-card wide">
-                <img
-                  src="./assets/method-placeholder.svg"
-                  alt="Placeholder diagram for method or pipeline"
-                />
-                <figcaption>
-                  Replace this figure with a teaser, pipeline diagram, or
-                  architecture overview.
-                </figcaption>
-              </figure>
             </div>
-          </div>
-        </section>
 
-        <section id="results" class="section reveal">
-          <div class="section-grid">
-            <div class="section-heading">
-              <p class="eyebrow">Qualitative + Quantitative</p>
-              <h2>Results</h2>
-            </div>
-            <div class="section-body results-layout">
-              <figure class="figure-card">
-                <img
-                  src="./assets/results-placeholder.svg"
-                  alt="Placeholder panel for results and comparisons"
-                />
-                <figcaption>
-                  Use this area for comparisons, benchmarks, or a qualitative
-                  gallery.
-                </figcaption>
-              </figure>
-
-              <div class="results-column">
-                <article class="result-card">
-                  <h3>Benchmark Slot</h3>
-                  <p>
-                    Add a compact result summary, such as accuracy, speed,
-                    generalization, or sample efficiency.
-                  </p>
-                </article>
-                <article class="result-card">
-                  <h3>Ablation Slot</h3>
-                  <p>
-                    Highlight what changes when a major component is removed or
-                    replaced.
-                  </p>
-                </article>
-                <article class="result-card">
-                  <h3>Demo Slot</h3>
-                  <p>
-                    Add a GIF, video thumbnail, or interactive demo link when
-                    assets are ready.
-                  </p>
-                </article>
+            <div class="column">
+              <div class="content">
+                <img src="./static/image/pipeline-network.svg" alt="Learn2Fold network placeholder" />
+                <br /><br />
+                Replace this right panel with the architecture diagram, training
+                loop, or model block diagram. This is the same two-column method
+                presentation pattern as the ElastoGen page.
               </div>
             </div>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <section id="resources" class="section section-grid reveal">
-          <div class="section-heading">
-            <p class="eyebrow">Links</p>
-            <h2>Resources</h2>
+    <section class="section">
+      <div class="container">
+        <h2 class="title is-2 has-text-centered">Experiments</h2>
+        <br />
+        <h2 class="subtitle has-text-justified">
+          <b style="font-size: 1.2em;">Qualitative Overview:</b> Replace the
+          twelve placeholder panels below with your figure grid, benchmark
+          snapshots, or example sequences. <span style="color: green;">Click on image</span>
+          to zoom in.
+        </h2>
+
+        <div class="columns is-centered is-full-width">
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-a.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-b.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-a.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-b.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-a.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-b.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+        </div>
+
+        <div class="columns is-centered is-full-width">
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-b.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-a.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-b.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-a.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-b.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+          <div class="column"><div class="content"><img src="./static/image/result-placeholder-a.svg" onclick="toggleFullscreen(this)" alt="Result placeholder" /></div></div>
+        </div>
+
+        <div class="columns is-centered is-full-width">
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+          <div class="column"><div class="content"><video autoplay controls muted loop height="100%"><source src="./static/video/placeholder.mp4" type="video/mp4" /></video></div></div>
+        </div>
+
+        <h2 class="subtitle has-text-justified">
+          <b style="font-size: 1.2em;">Versatility across Settings:</b> Use this
+          subsection for the second major result story, such as cross-domain
+          evaluation, generalization, transfer, or multi-modal demonstrations.
+        </h2>
+        <div class="columns is-centered is-full-width">
+          <div class="column">
+            <div class="content">
+              <video autoplay controls muted loop height="100%">
+                <source src="./static/video/placeholder.mp4" type="video/mp4" />
+              </video>
+            </div>
           </div>
-          <div class="section-body">
-            <div class="resource-list">
-              <a class="resource-row" href="#">
-                <span>Paper PDF</span>
-                <span class="resource-status">Replace link</span>
-              </a>
-              <a class="resource-row" href="#">
-                <span>arXiv</span>
-                <span class="resource-status">Replace link</span>
-              </a>
-              <a class="resource-row" href="#">
-                <span>Code Repository</span>
-                <span class="resource-status">Replace link</span>
-              </a>
-              <a class="resource-row" href="#">
-                <span>Dataset</span>
-                <span class="resource-status">Optional</span>
-              </a>
-              <a class="resource-row" href="#">
-                <span>Video / Demo</span>
-                <span class="resource-status">Optional</span>
-              </a>
+
+          <div class="column">
+            <div class="content">
+              <video autoplay controls muted loop height="100%">
+                <source src="./static/video/placeholder.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="subtitle has-text-justified">
+          <b style="font-size: 1.2em;">Capability on Complex Cases:</b> Use the
+          final subsection for the most visually persuasive examples, failure
+          cases, or additional demonstrations.
+        </h2>
+        <div class="columns is-centered is-full-width">
+          <div class="columns is-centered is-full-width">
+            <div class="column">
+              <div class="content">
+                <video autoplay controls muted loop height="100%">
+                  <source src="./static/video/placeholder.mp4" type="video/mp4" />
+                </video>
+              </div>
             </div>
 
-            <div class="bibtex-card">
-              <div class="bibtex-header">
-                <h3>BibTeX</h3>
-                <span>Update before release</span>
+            <div class="column">
+              <div class="content">
+                <video autoplay controls muted loop height="100%">
+                  <source src="./static/video/placeholder.mp4" type="video/mp4" />
+                </video>
               </div>
-              <pre><code>@misc{learn2fold2026,
-  title        = {Learn2Fold},
-  author       = {Add your author list here},
-  year         = {2026},
-  howpublished = {GitHub Pages project homepage},
-  note         = {Replace this placeholder citation block}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="fullscreenContainer" class="fullscreen-container" onclick="toggleFullscreen()">
+      <img id="fullscreenImage" src="" alt="Fullscreen Image" />
+    </div>
+
+    <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <h2 class="title is-2 has-text-centered">BibTeX</h2>
+        <pre><code>@misc{learn2fold2026,
+    title={Learn2Fold},
+    author={Anonymous Authors},
+    year={2026},
+    note={Replace this placeholder with the final citation}
 }</code></pre>
-            </div>
-          </div>
-        </section>
+      </div>
+    </section>
 
-        <section id="contact" class="section section-grid reveal">
-          <div class="section-heading">
-            <p class="eyebrow">Next Step</p>
-            <h2>Contact</h2>
-          </div>
-          <div class="section-body">
-            <p>
-              Add a contact email, lab homepage, or corresponding author entry
-              here. If you have supplementary files, poster PDFs, or slides,
-              this is also a good place to surface them.
-            </p>
-            <div class="contact-card">
-              <p class="contact-label">Suggested release flow</p>
+    <footer class="footer">
+      <div class="container">
+        <div class="columns is-centered">
+          <div class="column is-8">
+            <div class="content">
               <p>
-                Finalize copy, replace the placeholder SVGs with your figures,
-                push the repository to GitHub, then enable Pages from the
-                repository settings.
+                The page structure and styling are aligned with the
+                <a href="https://anunrulybunny.github.io/elastogen/">ElastoGen</a>
+                project page template, which credits
+                <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>.
               </p>
             </div>
           </div>
-        </section>
-      </main>
+        </div>
+      </div>
+    </footer>
 
-      <footer class="footer">
-        <p>Learn2Fold project page scaffold for GitHub Pages.</p>
-        <p>Design language inspired by academic project pages such as ElastoGen.</p>
-      </footer>
-    </div>
-
-    <script src="./script.js"></script>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
   </body>
 </html>

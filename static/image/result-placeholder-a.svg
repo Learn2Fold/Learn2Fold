@@ -1,0 +1,11 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" rx="24" fill="#F7FAFD"/>
+  <rect x="28" y="28" width="584" height="304" rx="18" fill="white" stroke="#D7E1EE"/>
+  <path d="M74 262L146 188L220 214L296 144L374 174L456 112L566 84" stroke="#4A90E2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M74 284H566" stroke="#DBE4F0" stroke-width="2"/>
+  <path d="M74 236H566" stroke="#DBE4F0" stroke-width="2"/>
+  <path d="M74 188H566" stroke="#DBE4F0" stroke-width="2"/>
+  <path d="M74 140H566" stroke="#DBE4F0" stroke-width="2"/>
+  <text x="76" y="88" fill="#24324A" font-family="Arial, sans-serif" font-size="28" font-weight="700">Learn2Fold Result Slot</text>
+  <text x="76" y="118" fill="#6B7A90" font-family="Arial, sans-serif" font-size="20">Replace with qualitative or quantitative panel</text>
+</svg>

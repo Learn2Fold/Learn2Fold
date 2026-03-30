@@ -1,0 +1,17 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="540" rx="28" fill="#FCFCFC"/>
+  <rect x="88" y="120" width="180" height="120" rx="24" fill="#F8FAFD" stroke="#D7E2EF"/>
+  <rect x="390" y="82" width="180" height="120" rx="24" fill="#EEF8F3" stroke="#CFE7DB"/>
+  <rect x="390" y="338" width="180" height="120" rx="24" fill="#FBF0E6" stroke="#F1D6BC"/>
+  <rect x="692" y="210" width="180" height="120" rx="24" fill="#F5F5FA" stroke="#E1E3F0"/>
+  <path d="M268 180H390" stroke="#8AA4C6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M570 142H616C642 142 664 164 664 190V240H692" stroke="#61A582" stroke-width="8" stroke-linecap="round"/>
+  <path d="M570 398H616C642 398 664 376 664 350V300H692" stroke="#D28A49" stroke-width="8" stroke-linecap="round"/>
+  <text x="129" y="188" fill="#24324A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Encoder</text>
+  <text x="138" y="222" fill="#64748B" font-family="Arial, sans-serif" font-size="18">Input features</text>
+  <text x="420" y="150" fill="#1F3A30" font-family="Arial, sans-serif" font-size="24" font-weight="700">Predictor A</text>
+  <text x="433" y="184" fill="#64748B" font-family="Arial, sans-serif" font-size="18">Main branch</text>
+  <text x="420" y="406" fill="#4B341E" font-family="Arial, sans-serif" font-size="24" font-weight="700">Predictor B</text>
+  <text x="416" y="440" fill="#64748B" font-family="Arial, sans-serif" font-size="18">Aux branch</text>
+  <text x="736" y="278" fill="#30364A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Output Head</text>
+</svg>

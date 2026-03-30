@@ -1,49 +1,28 @@
 # Learn2Fold GitHub Pages Starter
 
-This directory now contains a static project homepage scaffold inspired by academic project pages such as ElastoGen. It is designed to work on GitHub Pages without any build step.
+This repository now uses the ElastoGen-style academic project page structure with local `static/` assets, so the layout and interaction model closely match the reference page.
 
 ## Files
 
 - `index.html`: page structure
-- `styles.css`: all styling
-- `script.js`: section reveal animation
-- `assets/*.svg`: placeholder visuals you can replace with your own figures
+- `static/css/*`: Bulma, Font Awesome, and the page stylesheet
+- `static/js/*`: page JavaScript and Bulma helpers
+- `static/image/*`: placeholder logos and figure panels
+- `static/video/placeholder.mp4`: placeholder video used in demo slots
 
-## Publish options
+## Publish target
 
-You do **not** need to create a new GitHub personal account called `Learn2Fold`.
+This repo is already connected to:
 
-Recommended options:
+- `https://github.com/Learn2Fold/Learn2Fold`
 
-1. Use your existing GitHub account and create a repository named `Learn2Fold`.
-   Site URL: `https://<your-username>.github.io/Learn2Fold/`
-2. Create a GitHub organization named `Learn2Fold` and publish from a repository named `Learn2Fold.github.io`.
-   Site URL: `https://learn2fold.github.io/`
+Because the repository name is `Learn2Fold`, this is a GitHub Pages project site. Once Pages is enabled from `main` and `/(root)`, the default URL should be:
 
-Use option 1 if this is the fastest path.
-Use option 2 if you want the project to have its own identity without tying it to one person's account.
-
-Creating a separate personal account named `Learn2Fold` is usually the least attractive option because it adds separate login, permissions, ownership, and 2FA overhead.
+- `https://learn2fold.github.io/Learn2Fold/`
 
 ## Deploy
 
-If this folder is not already a Git repository:
-
-```bash
-git init
-git add .
-git commit -m "Add Learn2Fold GitHub Pages homepage"
-```
-
-Then create the remote repository on GitHub and push:
-
-```bash
-git branch -M main
-git remote add origin git@github.com:<your-username-or-org>/Learn2Fold.git
-git push -u origin main
-```
-
-Finally:
+On GitHub:
 
 1. Open the repository on GitHub
 2. Go to `Settings -> Pages`
@@ -53,9 +32,8 @@ Finally:
 
 ## What to replace next
 
-- Hero subtitle
-- Author list and affiliations
-- Project abstract
-- Paper, arXiv, code, dataset, and demo links
-- Placeholder SVG figures in `assets/`
-- BibTeX block
+- Title, subtitle, author list, and affiliations in `index.html`
+- Abstract, method text, experiment text, and BibTeX in `index.html`
+- Placeholder logos and figures in `static/image/`
+- Placeholder video in `static/video/placeholder.mp4`
+- Button links for paper, arXiv, demo, and code

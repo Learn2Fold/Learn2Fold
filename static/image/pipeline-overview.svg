@@ -1,0 +1,22 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="540" rx="28" fill="#F8FAFD"/>
+  <rect x="52" y="72" width="242" height="396" rx="24" fill="white" stroke="#D6E0EE"/>
+  <rect x="359" y="72" width="242" height="396" rx="24" fill="white" stroke="#D6E0EE"/>
+  <rect x="666" y="72" width="242" height="396" rx="24" fill="white" stroke="#D6E0EE"/>
+  <path d="M294 270H359" stroke="#9DAFCC" stroke-width="6" stroke-dasharray="10 10"/>
+  <path d="M601 270H666" stroke="#9DAFCC" stroke-width="6" stroke-dasharray="10 10"/>
+  <path d="M336 252L359 270L336 288" stroke="#9DAFCC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M643 252L666 270L643 288" stroke="#9DAFCC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="173" cy="208" r="58" fill="#EAF2FD"/>
+  <circle cx="480" cy="208" r="58" fill="#EEF8F3"/>
+  <circle cx="787" cy="208" r="58" fill="#FBF0E6"/>
+  <text x="104" y="323" fill="#24324A" font-family="Arial, sans-serif" font-size="28" font-weight="700">Input / Data</text>
+  <text x="101" y="360" fill="#64748B" font-family="Arial, sans-serif" font-size="22">Describe task setup or data</text>
+  <text x="91" y="389" fill="#64748B" font-family="Arial, sans-serif" font-size="22">conditioning in this panel.</text>
+  <text x="404" y="323" fill="#1F3A30" font-family="Arial, sans-serif" font-size="28" font-weight="700">Method Core</text>
+  <text x="397" y="360" fill="#64748B" font-family="Arial, sans-serif" font-size="22">Explain architecture, training,</text>
+  <text x="402" y="389" fill="#64748B" font-family="Arial, sans-serif" font-size="22">or optimization here.</text>
+  <text x="706" y="323" fill="#4B341E" font-family="Arial, sans-serif" font-size="28" font-weight="700">Output</text>
+  <text x="698" y="360" fill="#64748B" font-family="Arial, sans-serif" font-size="22">Summarize predictions, metrics,</text>
+  <text x="719" y="389" fill="#64748B" font-family="Arial, sans-serif" font-size="22">or deployment target.</text>
+</svg>
